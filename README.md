@@ -2,7 +2,7 @@
 ![Sparsh Sharma Banner](https://mrshelby0.github.io/Sparsh-Shelby-Portfolio/banner.png)
 
 <h1 align="center">Hi 👋, I'm Sparsh Sharma</h1>
-<h3 align="center">Front-end Developer • Java Enthusiast • Content Writer • UI/UX Tinkerer</h3>
+<h3 align="center">Front-End Developer • Content Strategist • UI/UX Tinkerer • F1 Fanatic</h3>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=Mrshelby0&label=Profile%20views&color=blueviolet&style=flat" alt="Profile views" />
@@ -17,29 +17,37 @@
 
 ## 🚀 About Me
 
-- 👨‍💻 **Full Stack Front-end Developer**: HTML, CSS, JavaScript, TypeScript, React, Tailwind CSS, Node.js, PHP, Python  
-- ☕ **Java Developer**: Advanced Java, Data Structures, OOP, API design  
-- ✍️ **Content Writer**: Blogging, SEO, UX Microcopy, Social Media Strategy  
-- 🛠️ **Tools & Platforms**: Git, GitHub, LinkedIn, Medium, HackerRank, LeetCode  
-- 🏎️ **F1 Fanatic**: If it’s fast and loud, I’m into it!
+- 💼 **Software Engineer @ NextBigE** (Noida) — building out front-end systems day to day
+- 👨‍💻 **Front-End Developer**: React, TypeScript, Tailwind CSS, Svelte, Django, Node.js, PHP, Python
+- 🎨 **Design-minded**: Figma-first workflow, motion-driven UI, seamless cross-device experiences
+- ✍️ **Content Strategist**: SEO blogging, brand voice, UX microcopy, social media strategy
+- 🌐 **Community Volunteer**: Django India, PyDelhi, AWS Cloud Clubs, PyEuro — content, socials & event coverage
+- 🏎️ **F1 Fanatic**: F1, Le Mans 24, Spa 24 Hours — if it's fast and loud, I'm watching
 
 ---
 
 ## 🏆 Skills & Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind,nodejs,php,python,java,git,github" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,svelte,tailwind,nodejs,php,python,java,figma,git,github" />
 </p>
 
 <details>
   <summary>See All My Skills</summary>
 
-- **Languages:** HTML, CSS, JavaScript, TypeScript, React, Tailwind CSS, Node.JS, PHP, Python, Java
+- **Languages & Frameworks:** HTML, CSS, JavaScript, TypeScript, React, Svelte, Tailwind CSS, Node.js, PHP, Python, Java, Django
+- **Design:** Figma, Web Engineering, UI/UX prototyping
 - **CS Fundamentals:** Data Structures, OOP
-- **Dev Tools:** Git, GitHub
-- **Content:** Blogging, Content Writing, SEO, UX Microcopy
-- **Soft Skills:** English Proficiency (Written & Spoken), Social Media Marketing, LinkedIn
+- **Dev Tools:** Git, GitHub, VS Code
+- **Content:** Blogging, Content Writing, SEO, UX Microcopy, Social Media Strategy
+- **Soft Skills:** English Proficiency (Written & Spoken), LinkedIn Strategy, Storytelling
+
 </details>
+
+### 📜 Certifications
+- Apna College — DSA with Java
+- Neo4j Certified Professional
+- Neo4j Graph Data Science Certification
 
 ---
 
@@ -79,15 +87,15 @@
 
 ## 🎉 Fun Facts
 
-- 🏎️ **Racing Obsession:** F1, Le Mans 24, Spa 24 Hours—if it’s fast and loud, I’ll watch it.
+- 🏎️ **Racing Obsession:** F1, Le Mans 24, Spa 24 Hours — if it's fast and loud, I'll watch it.
+- 📸 **Press Pass Moment:** Once got invited by Microsoft to cover a Grafana event — interviewed industry leaders and wrote a feature that landed strong engagement.
 - 🎨 **UI/UX Nerd:** I tinker with UI/UX until my cart flyouts have smoother transitions than my social life.
-- 🐦 **Branding Enthusiast:** Nicknamed someone “Dodo” and have called them that ever since. Branding: not just code, but relationships.
-- 🤹 **Code & Creativity:** Front-end dev by day, content writer by night, and somehow my GitHub still survives.
+- 🤹 **Code & Creativity:** Front-end dev by day, content strategist by night, and somehow my GitHub still survives.
 
 ---
 
-> “I build UI that moves, and write words that matter.”
+> "I build UI that moves, and write words that matter."
 
 <p align="center">
-  <b>Let’s connect, collaborate, or just talk racing!</b>
+  <b>Let's connect, collaborate, or just talk racing!</b>
 </p>
