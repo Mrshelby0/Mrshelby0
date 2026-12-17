@@ -40,10 +40,8 @@ Off the clock I volunteer with **Django India, PyDelhi and AWS Cloud Clubs**, wr
 ### `B2` &nbsp;Dispatches from the newsroom
 
 <!-- DISPATCHES:START -->
-- `17 DEC` Pushed 4 commits to [`Sparsh-Shelby-Portfolio`](https://github.com/Mrshelby0/Sparsh-Shelby-Portfolio)
-- `17 DEC` Launched a new repository, [`Mrshelby0`](https://github.com/Mrshelby0/Mrshelby0)
-- `15 DEC` Opened a pull request in [`adamofarch/video_parser`](https://github.com/adamofarch/video_parser): *Add keyword search endpoint*
-- `14 DEC` Pushed 2 commits to [`anime-aveniue`](https://github.com/Mrshelby0/anime-aveniue)
+- `14 DEC` Pushed 1 commit to [`Sparsh-Shelby-Portfolio`](https://github.com/Mrshelby0/Sparsh-Shelby-Portfolio)
+- `11 DEC` Pushed 1 commit to [`Sparsh-Shelby-Portfolio`](https://github.com/Mrshelby0/Sparsh-Shelby-Portfolio)
 <!-- DISPATCHES:END -->
 
 ### `C1` &nbsp;Classifieds
