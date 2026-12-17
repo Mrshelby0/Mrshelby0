@@ -1,101 +1,69 @@
-<!-- Profile Banner -->
-![Sparsh Sharma Banner](https://mrshelby0.github.io/Sparsh-Shelby-Portfolio/banner.png)
+<!--
+  The Shelby Times, GitHub Edition.
+  assets/masthead.svg, assets/markets.svg and the Dispatches list are reprinted
+  every morning by .github/workflows/front-page.yml. Edit the rest by hand.
+-->
 
-<h1 align="center">Hi 👋, I'm Sparsh Sharma</h1>
-<h3 align="center">Front-End Developer • Content Strategist • UI/UX Tinkerer • F1 Fanatic</h3>
+<a href="https://portfolio-eta-lovat-73.vercel.app">
+  <img src="assets/masthead.svg" width="100%" alt="The Shelby Times, GitHub Edition. Breaking: Delhi developer ships news & fintech, end to end." />
+</a>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Mrshelby0&label=Profile%20views&color=blueviolet&style=flat" alt="Profile views" />
-  <a href="https://mrshelby0.github.io/Sparsh-Shelby-Portfolio/"><img src="https://img.shields.io/badge/Portfolio-Visit-009688?style=flat-square&logo=githubpages" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/sparsh-sharma-2805bb291/"><img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat-square&logo=linkedin" alt="LinkedIn" /></a>
-  <a href="https://medium.com/@sparshsharma1409"><img src="https://img.shields.io/badge/Medium-Read%20my%20blogs-black?style=flat-square&logo=medium" alt="Medium" /></a>
-  <a href="https://leetcode.com/u/sparshsharma1409/"><img src="https://img.shields.io/badge/LeetCode-Profile-orange?style=flat-square&logo=leetcode" alt="LeetCode" /></a>
-  <a href="https://www.hackerrank.com/profile/sparshsharma1409"><img src="https://img.shields.io/badge/HackerRank-Profile-2EC866?style=flat-square&logo=hackerrank" alt="HackerRank" /></a>
+  <a href="https://portfolio-eta-lovat-73.vercel.app"><img src="https://img.shields.io/badge/READ_THE_FULL_EDITION-ff4a2e?style=for-the-badge&labelColor=0b0a08" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/sparsh-sharma-2805bb291/"><img src="https://img.shields.io/badge/LinkedIn-0b0a08?style=for-the-badge&logo=linkedin&logoColor=efe8da" alt="LinkedIn" /></a>
+  <a href="https://medium.com/@sparshsharma1409"><img src="https://img.shields.io/badge/Medium-0b0a08?style=for-the-badge&logo=medium&logoColor=efe8da" alt="Medium" /></a>
+  <a href="https://leetcode.com/u/sparshsharma1409/"><img src="https://img.shields.io/badge/LeetCode-0b0a08?style=for-the-badge&logo=leetcode&logoColor=efe8da" alt="LeetCode" /></a>
+  <a href="mailto:sparshsharma1409@gmail.com"><img src="https://img.shields.io/badge/Write_to_the_editor-0b0a08?style=for-the-badge&logo=gmail&logoColor=efe8da" alt="Email" /></a>
 </p>
 
----
+### `A1` &nbsp;The lead story
 
-## 🚀 About Me
+I'm **Sparsh Sharma** (Shelby), a full-stack developer at **NextBigE** in Delhi NCR. I build **[NewsMuncher](https://newsmuncher.com)**, a personalized news discovery platform, and **Snift**, its stock-analysis product. I started on the frontend with React and TypeScript, and now I work across the whole stack: Django REST APIs, PostgreSQL, Celery pipelines and Docker.
 
-- 💼 **Software Engineer @ NextBigE** (Noida) — building out front-end systems day to day
-- 👨‍💻 **Front-End Developer**: React, TypeScript, Tailwind CSS, Svelte, Django, Node.js, PHP, Python
-- 🎨 **Design-minded**: Figma-first workflow, motion-driven UI, seamless cross-device experiences
-- ✍️ **Content Strategist**: SEO blogging, brand voice, UX microcopy, social media strategy
-- 🌐 **Community Volunteer**: Django India, PyDelhi, AWS Cloud Clubs, PyEuro — content, socials & event coverage
-- 🏎️ **F1 Fanatic**: F1, Le Mans 24, Spa 24 Hours — if it's fast and loud, I'm watching
+Off the clock I volunteer with **Django India, PyDelhi and AWS Cloud Clubs**, write about developer life on **[Medium](https://medium.com/@sparshsharma1409)**, and watch anything with an engine: F1, Le Mans, Spa 24 Hours.
 
----
+### `A2` &nbsp;Top stories
 
-## 🏆 Skills & Tech Stack
+| | Story | Desk |
+|:--|:--|:--|
+| **[NewsMuncher](https://newsmuncher.com)** | A news reader that learns what you actually want to read: topic feeds, keep/pass feedback, a news map, TextRank summaries. | `React` `TypeScript` `Django` `Celery` |
+| **Snift** | One number for a stock's health: the DVM score (Durability, Valuation, Momentum), quarterly financials, news that backfills itself. | `DRF` `PostgreSQL` `Redis` `MUI` |
+| **[The Shelby Times](https://github.com/Mrshelby0/Sparsh-Shelby-Portfolio)** | My portfolio, printed as a late-night newspaper, with a live ticker, a halftone lead photo and letters to the editor. | `React` `Tailwind` `Vite` |
+| **[Video Parser](https://github.com/adamofarch/video_parser)** | Search inside a video by what was said. Subtitles via ccextractor, indexed for keyword search. | `Django` `Celery` `DynamoDB` |
+| **[Anime Avenue](https://github.com/Mrshelby0/anime-aveniue)** | Storefront for an anime merchandise business: katanas, figures and posters. | `React` `Tailwind` `FastAPI` |
+| **[Valorant Esports Assistant](https://github.com/Mrshelby0/VALORANT-Esports-Assistant)** | A scout that answers questions about pro players and teams. | `AWS Bedrock` `S3` |
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,svelte,tailwind,nodejs,php,python,java,figma,git,github" />
+### `B1` &nbsp;Markets
+
+<img src="assets/markets.svg" width="100%" alt="Markets: GitHub contributions, streak, repositories, stars and top languages, updated daily." />
+
+### `B2` &nbsp;Dispatches from the newsroom
+
+<!-- DISPATCHES:START -->
+- `17 DEC` Pushed 4 commits to [`Sparsh-Shelby-Portfolio`](https://github.com/Mrshelby0/Sparsh-Shelby-Portfolio)
+- `17 DEC` Launched a new repository, [`Mrshelby0`](https://github.com/Mrshelby0/Mrshelby0)
+- `15 DEC` Opened a pull request in [`adamofarch/video_parser`](https://github.com/adamofarch/video_parser): *Add keyword search endpoint*
+- `14 DEC` Pushed 2 commits to [`anime-aveniue`](https://github.com/Mrshelby0/anime-aveniue)
+<!-- DISPATCHES:END -->
+
+### `C1` &nbsp;Classifieds
+
+**For hire, by the desk.**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=react,ts,js,tailwind,vite,html,css&theme=dark" alt="Frontend: React, TypeScript, JavaScript, Tailwind, Vite, HTML, CSS" /><br/>
+  <img src="https://skillicons.dev/icons?i=python,django,fastapi,nodejs,java,postgres,redis&theme=dark" alt="Backend: Python, Django, FastAPI, Node.js, Java, PostgreSQL, Redis" /><br/>
+  <img src="https://skillicons.dev/icons?i=docker,aws,githubactions,linux,git,figma&theme=dark" alt="Ops and tools: Docker, AWS, GitHub Actions, Linux, Git, Figma" />
 </p>
 
-<details>
-  <summary>See All My Skills</summary>
+**Public notices.** Neo4j Certified Professional · Neo4j Graph Data Science · HackerRank Software Engineer · DSA with Java (Apna College)
 
-- **Languages & Frameworks:** HTML, CSS, JavaScript, TypeScript, React, Svelte, Tailwind CSS, Node.js, PHP, Python, Java, Django
-- **Design:** Figma, Web Engineering, UI/UX prototyping
-- **CS Fundamentals:** Data Structures, OOP
-- **Dev Tools:** Git, GitHub, VS Code
-- **Content:** Blogging, Content Writing, SEO, UX Microcopy, Social Media Strategy
-- **Soft Skills:** English Proficiency (Written & Spoken), LinkedIn Strategy, Storytelling
+**Lost & found.** LOST: one semicolon, last seen in production. FOUND: two hundred more in a pull request. Owner please collect.
 
-</details>
+**Situations wanted.** Full-stack developer seeks hard problems. Freelance or full-time; remote or Delhi NCR. Reply to [sparshsharma1409@gmail.com](mailto:sparshsharma1409@gmail.com).
 
-### 📜 Certifications
-- Apna College — DSA with Java
-- Neo4j Certified Professional
-- Neo4j Graph Data Science Certification
-
----
-
-## ✨ Featured Projects
-
-| Project | Description | Tech |
-|---|---|---|
-| [Sparsh-Shelby-Portfolio](https://github.com/Mrshelby0/Sparsh-Shelby-Portfolio) | My personal portfolio, built to showcase my journey, skills, and flair. | React, Tailwind |
-| [iPhone Clone (React.js)](https://github.com/Mrshelby0/Iphone_clone_Reactjs) | Pixel-perfect iPhone UI clone in React. | React, CSS |
-| [Java Advance Projects](https://github.com/Mrshelby0/Java-advance-projects-) | Collection of advanced Java projects, algorithms, and API demos. | Java |
-| [anime-aveniue](https://github.com/Mrshelby0/anime-aveniue) | Modern anime streaming UI concept. | React, Tailwind |
-| [My_Portfolio](https://github.com/Mrshelby0/My_Portfolio) | Alternate portfolio experiments. | HTML, CSS |
-| [multi-ui-serving-api](https://github.com/adamofarch/multi-ui-serving-api) | API for serving multiple UIs (contributor). | Node.js |
-
----
-
-## 📊 GitHub Stats
+<br/>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Mrshelby0&theme=tokyonight" />
-  <img src="https://github-readme-stats.vercel.app/api?username=Mrshelby0&show_icons=true&theme=tokyonight" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mrshelby0&layout=compact&theme=tokyonight" />
-</p>
-
----
-
-## 🌐 Find Me Everywhere
-
-- **GitHub:** [Mrshelby0](https://github.com/Mrshelby0)
-- **Website:** [mrshelby0.github.io/Sparsh-Shelby-Portfolio](https://mrshelby0.github.io/Sparsh-Shelby-Portfolio/)
-- **LinkedIn:** [Sparsh Sharma](https://www.linkedin.com/in/sparsh-sharma-2805bb291/)
-- **Medium:** [@sparshsharma1409](https://medium.com/@sparshsharma1409)
-- **HackerRank:** [sparshsharma1409](https://www.hackerrank.com/profile/sparshsharma1409)
-- **LeetCode:** [sparshsharma1409](https://leetcode.com/u/sparshsharma1409/)
-
----
-
-## 🎉 Fun Facts
-
-- 🏎️ **Racing Obsession:** F1, Le Mans 24, Spa 24 Hours — if it's fast and loud, I'll watch it.
-- 📸 **Press Pass Moment:** Once got invited by Microsoft to cover a Grafana event — interviewed industry leaders and wrote a feature that landed strong engagement.
-- 🎨 **UI/UX Nerd:** I tinker with UI/UX until my cart flyouts have smoother transitions than my social life.
-- 🤹 **Code & Creativity:** Front-end dev by day, content strategist by night, and somehow my GitHub still survives.
-
----
-
-> "I build UI that moves, and write words that matter."
-
-<p align="center">
-  <b>Let's connect, collaborate, or just talk racing!</b>
+  <sub><b>THE SHELBY TIMES</b> · Written, designed and printed in Delhi NCR · Reprinted every morning by a GitHub Action</sub>
 </p>

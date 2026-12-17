@@ -1,0 +1,42 @@
+# Reprints the profile "front page" every morning.
+name: Print the morning edition
+
+on:
+  schedule:
+    - cron: "17 0 * * *" # 05:47 IST daily (cron is in UTC)
+  workflow_dispatch: # "Run workflow" button in the Actions tab
+  push:
+    branches: [main]
+    paths:
+      - "scripts/**"
+      - ".github/workflows/front-page.yml"
+
+permissions:
+  contents: write # needed to commit the new SVGs and README
+
+concurrency:
+  group: front-page
+  cancel-in-progress: true
+
+jobs:
+  print:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Print today's edition
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python scripts/front_page.py
+
+      - name: Commit if anything changed
+        run: |
+          git config user.name "shelby-times-press"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/masthead.svg assets/markets.svg README.md
+          git diff --cached --quiet || git commit -m "Morning edition: $(TZ=Asia/Kolkata date '+%d %b %Y')"
+          git push
