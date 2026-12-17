@@ -18,7 +18,7 @@
 
 ### `A1` &nbsp;The lead story
 
-I'm **Sparsh Sharma** (Shelby), a full-stack developer at **NextBigE** in Delhi NCR. I build **[NewsMuncher](https://newsmuncher.com)**, a personalized news discovery platform, and **Snift**, its stock-analysis product. I started on the frontend with React and TypeScript, and now I work across the whole stack: Django REST APIs, PostgreSQL, Celery pipelines and Docker.
+I'm **Sparsh Sharma** (Shelby), a full-stack developer at **NextBigE** in Delhi NCR. I build **[NewsMuncher](https://newsmuncher.com)**, a personalized news discovery platform, and **[Snifts](https://snifts.com/)**, its stock-analysis product. I started on the frontend with React and TypeScript, and now I work across the whole stack: Django REST APIs, PostgreSQL, Celery pipelines and Docker.
 
 Off the clock I volunteer with **Django India, PyDelhi and AWS Cloud Clubs**, write about developer life on **[Medium](https://medium.com/@sparshsharma1409)**, and watch anything with an engine: F1, Le Mans, Spa 24 Hours.
 
@@ -27,7 +27,7 @@ Off the clock I volunteer with **Django India, PyDelhi and AWS Cloud Clubs**, wr
 | | Story | Desk |
 |:--|:--|:--|
 | **[NewsMuncher](https://newsmuncher.com)** | A news reader that learns what you actually want to read: topic feeds, keep/pass feedback, a news map, TextRank summaries. | `React` `TypeScript` `Django` `Celery` |
-| **Snift** | One number for a stock's health: the DVM score (Durability, Valuation, Momentum), quarterly financials, news that backfills itself. | `DRF` `PostgreSQL` `Redis` `MUI` |
+| **[Snifts](https://snifts.com/)** | One number for a stock's health: the DVM score (Durability, Valuation, Momentum), quarterly financials, news that backfills itself. | `DRF` `PostgreSQL` `Redis` `MUI` |
 | **[The Shelby Times](https://github.com/Mrshelby0/Sparsh-Shelby-Portfolio)** | My portfolio, printed as a late-night newspaper, with a live ticker, a halftone lead photo and letters to the editor. | `React` `Tailwind` `Vite` |
 | **[Video Parser](https://github.com/adamofarch/video_parser)** | Search inside a video by what was said. Subtitles via ccextractor, indexed for keyword search. | `Django` `Celery` `DynamoDB` |
 | **[Anime Avenue](https://github.com/Mrshelby0/anime-aveniue)** | Storefront for an anime merchandise business: katanas, figures and posters. | `React` `Tailwind` `FastAPI` |
