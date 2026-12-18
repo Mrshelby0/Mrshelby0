@@ -40,6 +40,7 @@ Off the clock I volunteer with **Django India, PyDelhi and AWS Cloud Clubs**, wr
 ### `B2` &nbsp;Dispatches from the newsroom
 
 <!-- DISPATCHES:START -->
+- `17 DEC` Pushed 1 commit to [`Mrshelby0`](https://github.com/Mrshelby0/Mrshelby0)
 - `14 DEC` Pushed 1 commit to [`Sparsh-Shelby-Portfolio`](https://github.com/Mrshelby0/Sparsh-Shelby-Portfolio)
 - `11 DEC` Pushed 1 commit to [`Sparsh-Shelby-Portfolio`](https://github.com/Mrshelby0/Sparsh-Shelby-Portfolio)
 <!-- DISPATCHES:END -->
